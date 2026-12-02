@@ -79,7 +79,7 @@ Generative AI-focused application designed to provide supportive conversational 
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: **Add your LinkedIn URL**
+- 💼 LinkedIn: [**Add your LinkedIn URL**](https://www.linkedin.com/in/yuvraj-singh-10682028a?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - 💻 GitHub: [@Yuvraj2511](https://github.com/Yuvraj2511)
 - 🌐 Portfolio: [yuvraj-portfolio-jet.vercel.app](https://yuvraj-portfolio-jet.vercel.app)
 
