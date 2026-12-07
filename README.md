@@ -1,90 +1,30 @@
-# Hi, I'm Yuvraj Singh 👋
+<div align="center">
 
-### Computer Science Student • Software Developer • AI/ML Enthusiast
+<!-- Typing SVG Header -->
+<a href="https://yuvraj-portfolio-jet.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Yuvraj+Singh+%F0%9F%91%8B;Computer+Science+Student+%40+VIT+Vellore;Software+Developer+%7C+AI%2FML+Enthusiast;Building+Intelligent+Software+Solutions" alt="Typing SVG" />
+</a>
 
-I'm a Computer Science student at **Vellore Institute of Technology (VIT Vellore)** with a strong interest in software development, Artificial Intelligence, Machine Learning, Computer Vision and Generative AI.
-
-I enjoy turning ideas into practical applications and building intelligent systems using modern technologies.
-
----
-
-## 🚀 About Me
-
-- 🎓 Computer Science Engineering student at VIT Vellore
-- 💻 Interested in Software Development and AI/ML
-- 🤖 Exploring Generative AI and Computer Vision
-- 🧠 Strong interest in Data Structures & Algorithms
-- ☁️ Certified in Oracle Cloud AI technologies
-- 🔭 Currently building practical AI-powered applications
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-Java • Python • C/C++ • JavaScript • SQL
-
-### Web Development
-HTML • CSS • React.js • Node.js
-
-### AI / ML
-Machine Learning • Deep Learning • CNN • Computer Vision • Generative AI
-
-### Frameworks & Tools
-TensorFlow • Keras • OpenCV • Scikit-learn • Playwright • Git • GitHub
-
-### Databases & Cloud
-MySQL • MongoDB • Redis • Oracle Cloud
-
----
-
-## 📌 Featured Projects
-
-### 🏥 Multimodal Diagnostic Case Retrieval System
-
-Healthcare AI system designed to retrieve similar historical clinical cases using multimodal embeddings and vector similarity search.
-
-**Technologies:** BioCLIP • Qdrant • Node.js
-
----
-
-### 🖼️ Image Steganography Detection
-
-Deep learning-based system for detecting hidden information in digital images using image analysis and neural networks.
-
-**Technologies:** Python • CNN • Deep Learning
-
----
-
-### 🤖 Mental Health Support System
-
-Generative AI-focused application designed to provide supportive conversational interactions using modern AI technologies.
-
-**Technologies:** Python • Generative AI • LLM
-
----
-
-## 🏆 Certifications
-
-- Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
-- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
-
----
-
-## 🌐 Portfolio
-
-### [Visit My Portfolio →](https://yuvraj-portfolio-jet.vercel.app)
-
----
-
-## 📫 Connect With Me
-
-- 💼 LinkedIn: [**Add your LinkedIn URL**](https://www.linkedin.com/in/yuvraj-singh-10682028a?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- 💻 GitHub: [@Yuvraj2511](https://github.com/Yuvraj2511)
-- 🌐 Portfolio: [yuvraj-portfolio-jet.vercel.app](https://yuvraj-portfolio-jet.vercel.app)
-
----
-
-<p align="center">
-  <i>Building intelligent software solutions.</i>
+<p>
+  <a href="https://yuvraj-portfolio-jet.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-0EA5E9?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/yuvraj-singh-10682028a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Yuvraj2511"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+```python
+class YuvrajSingh:
+    def __init__(self):
+        self.university = "Vellore Institute of Technology (VIT Vellore)"
+        self.degree = "B.Tech in Computer Science & Engineering"
+        self.focus = ["Software Development", "AI / ML", "Computer Vision", "Generative AI"]
+        self.core_strength = "Data Structures & Algorithms"
+        self.certifications = ["Oracle Cloud Infrastructure AI"]
+
+    def mission(self):
+        return "Turning ideas into practical applications and building intelligent systems."
