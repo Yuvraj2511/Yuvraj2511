@@ -1,6 +1,10 @@
 <div align="center">
 
-# Hi, I'm Yuvraj Singh 👋
+<!-- Compact Animated Typing Header (fits cleanly without clipping) -->
+<a href="https://yuvraj-portfolio-jet.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=480&height=45&lines=Hi%2C+I'm+Yuvraj+Singh+%F0%9F%91%8B;CS+Student+%40+VIT+Vellore;Software+%26+AI%2FML+Developer" alt="Typing Animation" />
+</a>
+
 ### Computer Science Student @ VIT Vellore • Software Developer • AI/ML Enthusiast
 
 <p>
@@ -130,14 +134,13 @@
 
 <div align="center">
   <a href="https://yuvraj-portfolio-jet.vercel.app">
-    <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-yuvraj--portfolio--jet.vercel.app-2563EB?style=for-the-badge" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/🚀_Visit_My_Portfolio-2563EB?style=for-the-badge" alt="Portfolio" />
   </a>
-  <br /><br />
   <a href="https://www.linkedin.com/in/yuvraj-singh-10682028a">
-    <img src="https://img.shields.io/badge/LinkedIn-Yuvraj_Singh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Yuvraj2511">
-    <img src="https://img.shields.io/badge/GitHub-%40Yuvraj2511-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <br /><br />
   <i>"Building intelligent software solutions."</i>
