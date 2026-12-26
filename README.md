@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Compact Animated Typing Header (fits cleanly without clipping) -->
-<a href="https://yuvraj-portfolio-jet.vercel.app">
+<a href="[https://yuvraj-portfolio-jet.vercel.app](https://yuvrajportfolio-one.vercel.app/)">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=480&height=45&lines=Hi%2C+I'm+Yuvraj+Singh+%F0%9F%91%8B;CS+Student+%40+VIT+Vellore;Software+%26+AI%2FML+Developer" alt="Typing Animation" />
 </a>
 
